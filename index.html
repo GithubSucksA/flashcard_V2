@@ -1,0 +1,1301 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcard App v2</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .header h1 {
+            margin-bottom: 10px;
+            font-size: 2em;
+        }
+        
+        .header-controls {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .header-controls label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+            font-size: 0.9em;
+        }
+        
+        .header-controls input[type="checkbox"] {
+            cursor: pointer;
+            width: 18px;
+            height: 18px;
+        }
+        
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 20px;
+            padding: 20px;
+            max-width: 1600px;
+            margin: 0 auto;
+        }
+        
+        .section {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .section h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        .section h3 {
+            color: #764ba2;
+            margin-top: 15px;
+            margin-bottom: 10px;
+            font-size: 1em;
+        }
+        
+        input[type="text"],
+        input[type="number"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1em;
+            font-family: inherit;
+        }
+        
+        input[type="text"]:focus,
+        input[type="number"]:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+        
+        button {
+            background-color: #667eea;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.95em;
+            transition: background-color 0.2s;
+            width: 100%;
+            margin-top: 8px;
+        }
+        
+        button:hover {
+            background-color: #764ba2;
+        }
+        
+        button:disabled {
+            background-color: #ccc;
+            cursor: not-allowed;
+        }
+        
+        button.secondary {
+            background-color: #666;
+        }
+        
+        button.secondary:hover {
+            background-color: #555;
+        }
+        
+        button.danger {
+            background-color: #e74c3c;
+        }
+        
+        button.danger:hover {
+            background-color: #c0392b;
+        }
+        
+        button.success {
+            background-color: #27ae60;
+        }
+        
+        button.success:hover {
+            background-color: #229954;
+        }
+        
+        .card {
+            background: #f9f9f9;
+            border-left: 4px solid #667eea;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 4px;
+        }
+        
+        .card p {
+            margin: 8px 0;
+        }
+        
+        .card strong {
+            color: #333;
+        }
+        
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .modal.show {
+            display: flex;
+        }
+        
+        .modal-content {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            width: 90%;
+            max-width: 500px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        }
+        
+        .modal-content h2 {
+            margin-bottom: 15px;
+        }
+        
+        .modal-buttons {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        
+        .modal-buttons button {
+            flex: 1;
+        }
+        
+        .alert {
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 4px;
+            border-left: 4px solid;
+        }
+        
+        .alert.success {
+            background-color: #d4edda;
+            color: #155724;
+            border-color: #28a745;
+        }
+        
+        .alert.error {
+            background-color: #f8d7da;
+            color: #721c24;
+            border-color: #f5c6cb;
+        }
+        
+        .alert.info {
+            background-color: #d1ecf1;
+            color: #0c5460;
+            border-color: #bee5eb;
+        }
+        
+        .progress-bar {
+            width: 100%;
+            height: 20px;
+            background-color: #eee;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 10px 0;
+        }
+        
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+            transition: width 0.3s;
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin: 10px 0;
+        }
+        
+        .stat-item {
+            background: #f0f0f0;
+            padding: 10px;
+            border-radius: 4px;
+            text-align: center;
+        }
+        
+        .stat-value {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #667eea;
+        }
+        
+        .stat-label {
+            font-size: 0.85em;
+            color: #666;
+        }
+        
+        .difficulty-buttons {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+            margin: 15px 0;
+        }
+        
+        .difficulty-buttons button {
+            padding: 12px;
+            font-size: 0.95em;
+            margin: 0;
+        }
+        
+        .tab-buttons {
+            display: flex;
+            gap: 5px;
+            margin-bottom: 15px;
+        }
+        
+        .tab-buttons button {
+            flex: 1;
+            margin: 0;
+            background-color: #ddd;
+            color: #333;
+        }
+        
+        .tab-buttons button.active {
+            background-color: #667eea;
+            color: white;
+        }
+        
+        .tab-content {
+            display: none;
+        }
+        
+        .tab-content.active {
+            display: block;
+        }
+        
+        .edit-buttons {
+            display: flex;
+            gap: 5px;
+            margin-top: 10px;
+        }
+        
+        .edit-buttons button {
+            flex: 1;
+            margin: 0;
+            padding: 8px;
+            font-size: 0.85em;
+        }
+        
+        input[type="file"] {
+            display: none;
+        }
+        
+        .hidden {
+            display: none;
+        }
+        
+        body.dark-mode {
+            background-color: #1a1a1a;
+            color: #e0e0e0;
+        }
+        
+        body.dark-mode .section,
+        body.dark-mode .modal-content {
+            background-color: #2a2a2a;
+            color: #e0e0e0;
+        }
+        
+        body.dark-mode input[type="text"],
+        body.dark-mode input[type="number"],
+        body.dark-mode select,
+        body.dark-mode textarea {
+            background-color: #333;
+            color: #e0e0e0;
+            border-color: #444;
+        }
+        
+        body.dark-mode .card {
+            background-color: #333;
+            border-left-color: #667eea;
+        }
+        
+        body.dark-mode .stat-item {
+            background-color: #333;
+        }
+        
+        body.dark-mode .tab-buttons button {
+            background-color: #333;
+            color: #e0e0e0;
+        }
+        
+        @media (max-width: 1200px) {
+            .container {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+            
+            .header {
+                padding: 15px;
+            }
+            
+            .header h1 {
+                font-size: 1.5em;
+            }
+            
+            .header-controls {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🎓 Flashcard App v2</h1>
+        <div class="header-controls">
+            <label>
+                <input type="checkbox" id="darkModeToggle">
+                Dark Mode
+            </label>
+            <span id="modeIndicator"></span>
+        </div>
+    </div>
+    
+    <div class="container">
+        <!-- LEFT SECTION: Add & Manage Cards -->
+        <div class="section" id="leftSection">
+            <h2>📝 Add & Manage</h2>
+            
+            <div class="tab-buttons">
+                <button class="tab-btn active" data-tab="addCards">Add Cards</button>
+                <button class="tab-btn" data-tab="manageDeck">Manage Deck</button>
+            </div>
+            
+            <div class="tab-content active" id="addCards">
+                <h3>Add New Card</h3>
+                <select id="deckSelect">
+                    <option value="">-- Select Deck --</option>
+                </select>
+                <input type="text" id="newDeckName" placeholder="Or type new deck name">
+                
+                <input type="text" id="questionInput" placeholder="Question">
+                <textarea id="answerInput" placeholder="Answer (use / for multiple options&#10;e.g., hello / hi)"></textarea>
+                
+                <button onclick="addCard()">Add Card to Deck</button>
+                
+                <h3 style="margin-top: 20px;">Merge Decks</h3>
+                <select id="mergeDeck1">
+                    <option value="">-- Select Deck 1 --</option>
+                </select>
+                <select id="mergeDeck2">
+                    <option value="">-- Select Deck 2 --</option>
+                </select>
+                <input type="text" id="mergeNewName" placeholder="New merged deck name">
+                <button onclick="mergeDecks()">Merge Decks</button>
+            </div>
+            
+            <div class="tab-content" id="manageDeck">
+                <h3>Select Deck to Manage</h3>
+                <select id="manageDeckSelect" onchange="showDeckContents()">
+                    <option value="">-- Select Deck --</option>
+                </select>
+                <div id="deckContentsArea"></div>
+            </div>
+        </div>
+        
+        <!-- CENTER SECTION: Study -->
+        <div class="section" id="centerSection">
+            <h2>📚 Study</h2>
+            
+            <div class="tab-buttons">
+                <button class="tab-btn active" data-tab="study">Study Mode</button>
+                <button class="tab-btn" data-tab="dailyQuiz">Daily Quiz</button>
+                <button class="tab-btn" data-tab="stats">Statistics</button>
+            </div>
+            
+            <div class="tab-content active" id="study">
+                <h3>Progressive Study Mode</h3>
+                <select id="studyDeckSelect">
+                    <option value="">-- Select Deck --</option>
+                </select>
+                <label>
+                    <input type="checkbox" id="progressiveMode">
+                    Progressive Mode (5 cards at a time)
+                </label>
+                <button onclick="startProgressiveMode()">Start Study</button>
+                <div id="studyArea"></div>
+            </div>
+            
+            <div class="tab-content" id="dailyQuiz">
+                <h3>Daily Quiz</h3>
+                <p style="font-size: 0.9em; color: #666;">Cards you've struggled with. Auto-removes as you improve (3 consecutive correct).</p>
+                <button onclick="startDailyQuiz()">Start Daily Quiz</button>
+                <div id="dailyQuizArea"></div>
+            </div>
+            
+            <div class="tab-content" id="stats">
+                <h3>Deck Statistics</h3>
+                <select id="statsDeckSelect" onchange="showDeckStats()">
+                    <option value="">-- Select Deck --</option>
+                </select>
+                <div id="statsArea"></div>
+            </div>
+        </div>
+        
+        <!-- RIGHT SECTION: Import/Export/Delete -->
+        <div class="section" id="rightSection">
+            <h2>⚙️ Deck Tools</h2>
+            
+            <div class="tab-buttons">
+                <button class="tab-btn active" data-tab="importExport">Import/Export</button>
+                <button class="tab-btn" data-tab="delete">Delete</button>
+                <button class="tab-btn" data-tab="info">Deck Info</button>
+            </div>
+            
+            <div class="tab-content active" id="importExport">
+                <h3>Import Deck</h3>
+                <p style="font-size: 0.85em; color: #666; margin-bottom: 10px;">Format: question::answer</p>
+                <button onclick="triggerImport()">📂 Choose File</button>
+                <input type="file" id="importFile" accept=".txt">
+                
+                <h3>Export Deck</h3>
+                <select id="exportDeckSelect">
+                    <option value="">-- Select Deck --</option>
+                </select>
+                <button onclick="exportDeck()">📥 Export as .txt</button>
+            </div>
+            
+            <div class="tab-content" id="delete">
+                <h3>Delete Deck</h3>
+                <p style="font-size: 0.85em; color: #c74; margin-bottom: 10px;">This cannot be undone</p>
+                <select id="deleteDeckSelect">
+                    <option value="">-- Select Deck --</option>
+                </select>
+                <button class="danger" onclick="deleteDeck()">🗑️ Delete Deck</button>
+            </div>
+            
+            <div class="tab-content" id="info">
+                <h3>All Decks</h3>
+                <div id="allDecksInfo"></div>
+                <button onclick="exportAllStats()">Export All Stats</button>
+            </div>
+        </div>
+    </div>
+    
+    <div id="alertContainer"></div>
+
+    <script>
+        // ==================== DATA STRUCTURE ====================
+        // flashcards = {
+        //   "deck-name": [
+        //     {
+        //       id, question, answer, tags,
+        //       interval, easeFactor, lastReview, nextReview,
+        //       repetitions, correctCount, incorrectCount
+        //     }
+        //   ]
+        // }
+        
+        let flashcards = JSON.parse(localStorage.getItem('flashcards')) || {};
+        
+        const SM2 = {
+            calculateNextReview(card) {
+                const today = new Date().toISOString().split('T')[0];
+                
+                if (!card.lastReview) {
+                    card.lastReview = today;
+                    card.interval = 1;
+                    card.nextReview = this.addDays(today, 1);
+                } else {
+                    const daysElapsed = this.daysBetween(card.lastReview, today);
+                    if (daysElapsed >= card.interval) {
+                        card.interval = Math.max(1, Math.round(card.interval * card.easeFactor));
+                        card.nextReview = this.addDays(today, card.interval);
+                    }
+                }
+                return card.nextReview;
+            },
+            
+            updateEaseFactor(card, quality) {
+                // quality: 1 (Hard), 3 (Good), 5 (Easy)
+                const q = quality / 5;
+                card.easeFactor = Math.max(1.3, card.easeFactor + (0.1 - (5 - quality) * (0.08 + (5 - quality) * 0.02)));
+                card.easeFactor = Math.min(2.5, card.easeFactor);
+            },
+            
+            nextInterval(card, quality) {
+                this.updateEaseFactor(card, quality);
+                
+                if (quality < 3) {
+                    card.interval = 1;
+                } else {
+                    if (card.repetitions === 0) {
+                        card.interval = 1;
+                    } else if (card.repetitions === 1) {
+                        card.interval = 3;
+                    } else {
+                        card.interval = Math.round(card.interval * card.easeFactor);
+                    }
+                }
+                card.repetitions++;
+                return card.interval;
+            },
+            
+            addDays(dateStr, days) {
+                const date = new Date(dateStr);
+                date.setDate(date.getDate() + days);
+                return date.toISOString().split('T')[0];
+            },
+            
+            daysBetween(date1, date2) {
+                const d1 = new Date(date1);
+                const d2 = new Date(date2);
+                return Math.floor((d2 - d1) / (1000 * 60 * 60 * 24));
+            },
+            
+            isDue(card) {
+                const today = new Date().toISOString().split('T')[0];
+                return !card.nextReview || card.nextReview <= today;
+            }
+        };
+        
+        // ==================== INITIALIZATION ====================
+        function initializeCard(card) {
+            if (!card.id) card.id = Math.random().toString(36).substr(2, 9);
+            if (!card.interval) card.interval = 1;
+            if (!card.easeFactor) card.easeFactor = 2.5;
+            if (!card.lastReview) card.lastReview = null;
+            if (!card.nextReview) card.nextReview = new Date().toISOString().split('T')[0];
+            if (!card.repetitions) card.repetitions = 0;
+            if (!card.correctCount) card.correctCount = 0;
+            if (!card.incorrectCount) card.incorrectCount = 0;
+            if (!card.tags) card.tags = [];
+            if (!card.errorCount) card.errorCount = 0;
+            if (!card.inDailyQuiz) card.inDailyQuiz = false;
+            if (!card.dailyQuizConsecutiveCorrect) card.dailyQuizConsecutiveCorrect = 0;
+            return card;
+        }
+        
+        function saveToStorage() {
+            localStorage.setItem('flashcards', JSON.stringify(flashcards));
+        }
+        
+        // ==================== DAILY QUIZ MANAGEMENT ====================
+        function addToDailyQuiz(card) {
+            if (!card.inDailyQuiz) {
+                card.inDailyQuiz = true;
+                card.dailyQuizConsecutiveCorrect = 0;
+                card.errorCount = (card.errorCount || 0) + 1;
+            }
+        }
+        
+        function removeFromDailyQuiz(card) {
+            card.inDailyQuiz = false;
+            card.dailyQuizConsecutiveCorrect = 0;
+        }
+        
+        function recordDailyQuizCorrect(card) {
+            if (card.inDailyQuiz) {
+                card.dailyQuizConsecutiveCorrect = (card.dailyQuizConsecutiveCorrect || 0) + 1;
+                // Remove after 3 consecutive correct answers
+                if (card.dailyQuizConsecutiveCorrect >= 3) {
+                    removeFromDailyQuiz(card);
+                }
+            }
+        }
+        
+        function recordDailyQuizIncorrect(card) {
+            if (card.inDailyQuiz) {
+                card.dailyQuizConsecutiveCorrect = 0;
+            }
+        }
+        
+        function getDailyQuizCards() {
+            const quizCards = [];
+            for (const deckName in flashcards) {
+                flashcards[deckName].forEach(card => {
+                    if (card.inDailyQuiz) {
+                        quizCards.push({ ...card, sourceDeck: deckName });
+                    }
+                });
+            }
+            return quizCards;
+        }
+        
+        
+        // ==================== UI UTILITIES ====================
+        function showAlert(message, type = 'info') {
+            const container = document.getElementById('alertContainer');
+            const alert = document.createElement('div');
+            alert.className = `alert ${type}`;
+            alert.textContent = message;
+            container.appendChild(alert);
+            setTimeout(() => alert.remove(), 4000);
+        }
+        
+        function sanitize(text) {
+            return text.toLowerCase().replace(/[.,!?]/g, '').trim();
+        }
+        
+        function setupTabs() {
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    const section = e.target.closest('.section');
+                    const tabName = e.target.dataset.tab;
+                    
+                    section.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+                    section.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+                    
+                    e.target.classList.add('active');
+                    section.querySelector(`#${tabName}`).classList.add('active');
+                });
+            });
+        }
+        
+        function updateAllSelects() {
+            updateSelectOptions('deckSelect');
+            updateSelectOptions('studyDeckSelect');
+            updateSelectOptions('exportDeckSelect');
+            updateSelectOptions('deleteDeckSelect');
+            updateSelectOptions('manageDeckSelect');
+            updateSelectOptions('mergeDeck1');
+            updateSelectOptions('mergeDeck2');
+            updateSelectOptions('statsDeckSelect');
+        }
+        
+        function updateSelectOptions(elementId) {
+            const select = document.getElementById(elementId);
+            const sortedDecks = Object.keys(flashcards).sort();
+            const currentValue = select.value;
+            
+            select.innerHTML = '<option value="">-- Select Deck --</option>';
+            sortedDecks.forEach(deck => {
+                const option = document.createElement('option');
+                option.value = deck;
+                option.textContent = `${deck} (${flashcards[deck].length} cards)`;
+                select.appendChild(option);
+            });
+            
+            if (sortedDecks.includes(currentValue)) {
+                select.value = currentValue;
+            }
+        }
+        
+        // ==================== ADD CARD ====================
+        function addCard() {
+            const deckSelect = document.getElementById('deckSelect').value;
+            const newDeckName = document.getElementById('newDeckName').value.trim();
+            const question = document.getElementById('questionInput').value.trim();
+            const answer = document.getElementById('answerInput').value.trim();
+            
+            const deckName = newDeckName || deckSelect;
+            
+            if (!deckName || !question || !answer) {
+                showAlert('Please fill in all fields', 'error');
+                return;
+            }
+            
+            if (!flashcards[deckName]) flashcards[deckName] = [];
+            
+            const card = initializeCard({
+                question,
+                answer
+            });
+            
+            flashcards[deckName].push(card);
+            saveToStorage();
+            updateAllSelects();
+            
+            document.getElementById('newDeckName').value = '';
+            document.getElementById('questionInput').value = '';
+            document.getElementById('answerInput').value = '';
+            document.getElementById('questionInput').focus();
+            
+            showAlert(`Card added to "${deckName}"`, 'success');
+        }
+        
+        // ==================== MANAGE DECK ====================
+        function showDeckContents() {
+            const deckName = document.getElementById('manageDeckSelect').value;
+            const area = document.getElementById('deckContentsArea');
+            
+            if (!deckName || !flashcards[deckName]) {
+                area.innerHTML = '';
+                return;
+            }
+            
+            const deck = flashcards[deckName];
+            area.innerHTML = '';
+            
+            const info = document.createElement('div');
+            info.className = 'alert info';
+            info.textContent = `${deck.length} cards in this deck`;
+            area.appendChild(info);
+            
+            deck.forEach((card, idx) => {
+                const cardDiv = document.createElement('div');
+                cardDiv.className = 'card';
+                
+                const nextReview = card.nextReview ? new Date(card.nextReview).toLocaleDateString() : 'Never';
+                
+                cardDiv.innerHTML = `
+                    <p><strong>Q:</strong> ${card.question}</p>
+                    <p><strong>A:</strong> ${card.answer}</p>
+                    <p style="font-size: 0.85em; color: #666;">
+                        Status: ${card.nextReview && card.nextReview > new Date().toISOString().split('T')[0] ? '✓ Mastered' : '📝 Review due'}
+                        | Next: ${nextReview}
+                    </p>
+                    <div class="edit-buttons">
+                        <button onclick="editCard('${deckName}', ${idx})">Edit</button>
+                        <button onclick="deleteCard('${deckName}', ${idx})" class="danger">Delete</button>
+                    </div>
+                `;
+                area.appendChild(cardDiv);
+            });
+        }
+        
+        function editCard(deckName, idx) {
+            const card = flashcards[deckName][idx];
+            const newQuestion = prompt('Edit question:', card.question);
+            if (newQuestion === null) return;
+            
+            const newAnswer = prompt('Edit answer:', card.answer);
+            if (newAnswer === null) return;
+            
+            flashcards[deckName][idx].question = newQuestion.trim();
+            flashcards[deckName][idx].answer = newAnswer.trim();
+            saveToStorage();
+            showDeckContents();
+            showAlert('Card updated', 'success');
+        }
+        
+        function deleteCard(deckName, idx) {
+            if (confirm('Delete this card?')) {
+                flashcards[deckName].splice(idx, 1);
+                saveToStorage();
+                showDeckContents();
+                showAlert('Card deleted', 'success');
+            }
+        }
+        
+        // ==================== PROGRESSIVE MODE ====================
+        let progressiveState = {
+            deckName: null,
+            deck: [],
+            chunks: [],
+            chunkIndex: 0,
+            currentIndex: 0,
+            retryQueue: [],
+            totalCards: 0
+        };
+        
+        function startProgressiveMode() {
+            const deckName = document.getElementById('studyDeckSelect').value;
+            const progressive = document.getElementById('progressiveMode').checked;
+            
+            if (!deckName || !flashcards[deckName] || flashcards[deckName].length === 0) {
+                showAlert('Please select a deck', 'error');
+                return;
+            }
+            
+            const shuffled = [...flashcards[deckName]].sort(() => Math.random() - 0.5);
+            
+            if (progressive) {
+                progressiveState.chunks = [];
+                for (let i = 0; i < shuffled.length; i += 5) {
+                    progressiveState.chunks.push(shuffled.slice(i, i + 5));
+                }
+                progressiveState.chunkIndex = 0;
+                progressiveState.deck = progressiveState.chunks[0];
+            } else {
+                progressiveState.chunks = null;
+                progressiveState.deck = shuffled;
+            }
+            
+            progressiveState.currentIndex = 0;
+            progressiveState.deckName = deckName;
+            progressiveState.retryQueue = [];
+            progressiveState.totalCards = progressiveState.deck.length;
+            
+            showProgressiveCard();
+        }
+        
+        function showProgressiveCard() {
+            const area = document.getElementById('studyArea');
+            
+            if (progressiveState.currentIndex >= progressiveState.deck.length) {
+                if (progressiveState.retryQueue.length > 0) {
+                    progressiveState.deck = progressiveState.retryQueue.sort(() => Math.random() - 0.5);
+                    progressiveState.retryQueue = [];
+                    progressiveState.currentIndex = 0;
+                    progressiveState.totalCards = progressiveState.deck.length;
+                    showProgressiveCard();
+                } else if (progressiveState.chunks && progressiveState.chunkIndex < progressiveState.chunks.length - 1) {
+                    progressiveState.chunkIndex++;
+                    progressiveState.deck = [];
+                    for (let i = 0; i <= progressiveState.chunkIndex; i++) {
+                        progressiveState.deck = progressiveState.deck.concat(progressiveState.chunks[i]);
+                    }
+                    progressiveState.deck = progressiveState.deck.sort(() => Math.random() - 0.5);
+                    progressiveState.currentIndex = 0;
+                    progressiveState.totalCards = progressiveState.deck.length;
+                    showProgressiveCard();
+                } else {
+                    area.innerHTML = '<div class="alert success" style="text-align: center; font-size: 1.2em;">✨ Session Complete! 🎉</div>';
+                }
+                return;
+            }
+            
+            const card = progressiveState.deck[progressiveState.currentIndex];
+            const expectedAnswers = card.answer.split(' / ').map(a => sanitize(a.trim()));
+            
+            const progressInfo = progressiveState.chunks ? 
+                `Step ${progressiveState.chunkIndex + 1}/${progressiveState.chunks.length} (${progressiveState.totalCards} cards)` :
+                `${progressiveState.totalCards} cards`;
+            
+            const inputsHtml = expectedAnswers
+                .map((_, i) => `<input type="text" class="answer-input" placeholder="Answer ${i + 1}" data-index="${i}">`)
+                .join('');
+            
+            area.innerHTML = `
+                <div class="card">
+                    <p style="text-align: center; color: #667eea;"><strong>${progressInfo}</strong></p>
+                    <p style="text-align: center; font-size: 0.95em; color: #666;">${progressiveState.totalCards - progressiveState.currentIndex} remaining</p>
+                    <p style="margin: 15px 0;"><strong>Q:</strong> ${card.question}</p>
+                    ${inputsHtml}
+                    <button onclick="checkProgressiveAnswer()">Check Answer</button>
+                    <div id="progressResult"></div>
+                </div>
+            `;
+            
+            document.querySelector('.answer-input')?.focus();
+            
+            document.querySelectorAll('.answer-input').forEach(input => {
+                input.addEventListener('keypress', (e) => {
+                    if (e.key === 'Enter') {
+                        checkProgressiveAnswer();
+                    }
+                });
+            });
+        }
+        
+        function checkProgressiveAnswer() {
+            const card = progressiveState.deck[progressiveState.currentIndex];
+            const expectedAnswers = card.answer.split(' / ').map(a => sanitize(a.trim()));
+            const userAnswers = Array.from(document.querySelectorAll('.answer-input')).map(el => sanitize(el.value));
+            
+            document.querySelectorAll('.answer-input').forEach(el => el.disabled = true);
+            
+            const allCorrect = userAnswers.every(ans => expectedAnswers.includes(ans));
+            const resultDiv = document.getElementById('progressResult');
+            
+            // Find actual card in original deck to update it
+            let actualCard = flashcards[progressiveState.deckName].find(c => c.id === card.id);
+            if (!actualCard) actualCard = card;
+            
+            if (allCorrect) {
+                actualCard.correctCount++;
+                recordDailyQuizCorrect(actualCard);
+                resultDiv.innerHTML = '<div class="alert success">✓ Correct!</div>';
+                setTimeout(() => {
+                    progressiveState.currentIndex++;
+                    showProgressiveCard();
+                }, 800);
+            } else {
+                actualCard.incorrectCount++;
+                addToDailyQuiz(actualCard);
+                progressiveState.retryQueue.push(card);
+                progressiveState.totalCards++;
+                resultDiv.innerHTML = `<div class="alert error">✗ Incorrect. Answer: ${card.answer}</div><button onclick="continueProgressive()">Continue</button>`;
+            }
+            
+            saveToStorage();
+        }
+        
+        function continueProgressive() {
+            progressiveState.currentIndex++;
+            showProgressiveCard();
+        }
+        
+        // ==================== DAILY QUIZ ====================
+        let dailyQuizState = {
+            deck: [],
+            currentIndex: 0,
+            retryQueue: [],
+            totalCards: 0
+        };
+        
+        function startDailyQuiz() {
+            const quizCards = getDailyQuizCards();
+            
+            if (quizCards.length === 0) {
+                document.getElementById('dailyQuizArea').innerHTML = 
+                    '<div class="alert info">📚 No problem cards yet! Get some wrong in Study Mode first.</div>';
+                return;
+            }
+            
+            const shuffled = quizCards.sort(() => Math.random() - 0.5);
+            dailyQuizState.deck = shuffled;
+            dailyQuizState.currentIndex = 0;
+            dailyQuizState.retryQueue = [];
+            dailyQuizState.totalCards = shuffled.length;
+            
+            showDailyQuizCard();
+        }
+        
+        function showDailyQuizCard() {
+            const area = document.getElementById('dailyQuizArea');
+            
+            if (dailyQuizState.currentIndex >= dailyQuizState.deck.length) {
+                if (dailyQuizState.retryQueue.length > 0) {
+                    dailyQuizState.deck = dailyQuizState.retryQueue.sort(() => Math.random() - 0.5);
+                    dailyQuizState.retryQueue = [];
+                    dailyQuizState.currentIndex = 0;
+                    dailyQuizState.totalCards = dailyQuizState.deck.length;
+                    showDailyQuizCard();
+                } else {
+                    area.innerHTML = `
+                        <div class="alert success" style="text-align: center;">
+                            <div style="font-size: 1.3em; margin-bottom: 10px;">✨ Daily Quiz Complete!</div>
+                            <p>Keep practicing these tough ones!</p>
+                        </div>
+                    `;
+                }
+                return;
+            }
+            
+            const card = dailyQuizState.deck[dailyQuizState.currentIndex];
+            const expectedAnswers = card.answer.split(' / ').map(a => sanitize(a.trim()));
+            const remaining = dailyQuizState.totalCards - dailyQuizState.currentIndex;
+            const consecutive = card.dailyQuizConsecutiveCorrect || 0;
+            
+            area.innerHTML = `
+                <div class="card">
+                    <p style="text-align: center; color: #667eea;"><strong>${remaining} remaining | ${consecutive}/3 correct</strong></p>
+                    <p style="margin: 15px 0;"><strong>Q:</strong> ${card.question}</p>
+                    <input type="text" class="dailyquiz-answer" placeholder="Your answer">
+                    <button onclick="checkDailyQuizAnswer()">Check</button>
+                    <div id="dailyQuizResult"></div>
+                </div>
+            `;
+            
+            document.querySelector('.dailyquiz-answer').focus();
+            document.querySelector('.dailyquiz-answer').addEventListener('keypress', (e) => {
+                if (e.key === 'Enter') checkDailyQuizAnswer();
+            });
+        }
+        
+        function checkDailyQuizAnswer() {
+            const card = dailyQuizState.deck[dailyQuizState.currentIndex];
+            const expectedAnswers = card.answer.split(' / ').map(a => sanitize(a.trim()));
+            const userAnswer = sanitize(document.querySelector('.dailyquiz-answer').value);
+            
+            document.querySelector('.dailyquiz-answer').disabled = true;
+            
+            const resultDiv = document.getElementById('dailyQuizResult');
+            
+            // Find the actual card in flashcards to update it
+            let actualCard = null;
+            for (const deckName in flashcards) {
+                actualCard = flashcards[deckName].find(c => c.id === card.id);
+                if (actualCard) break;
+            }
+            
+            if (!actualCard) actualCard = card;
+            
+            if (expectedAnswers.includes(userAnswer)) {
+                actualCard.correctCount++;
+                recordDailyQuizCorrect(actualCard);
+                
+                if (actualCard.inDailyQuiz && actualCard.dailyQuizConsecutiveCorrect >= 3) {
+                    resultDiv.innerHTML = '<div class="alert success">✓ Correct! This card leaves Daily Quiz (3 consecutive).</div>';
+                } else {
+                    resultDiv.innerHTML = '<div class="alert success">✓ Correct!</div>';
+                }
+                
+                setTimeout(() => {
+                    dailyQuizState.currentIndex++;
+                    showDailyQuizCard();
+                }, 1200);
+            } else {
+                actualCard.incorrectCount++;
+                recordDailyQuizIncorrect(actualCard);
+                dailyQuizState.retryQueue.push(card);
+                dailyQuizState.totalCards++;
+                resultDiv.innerHTML = `<div class="alert error">✗ Incorrect. Answer: ${card.answer}</div><button onclick="continueDailyQuiz()">Continue</button>`;
+            }
+            
+            saveToStorage();
+        }
+        
+        function continueDailyQuiz() {
+            dailyQuizState.currentIndex++;
+            showDailyQuizCard();
+        }
+        
+        // ==================== STATISTICS ====================
+        function showDeckStats() {
+            const deckName = document.getElementById('statsDeckSelect').value;
+            const area = document.getElementById('statsArea');
+            
+            if (!deckName || !flashcards[deckName]) {
+                area.innerHTML = '';
+                return;
+            }
+            
+            const deck = flashcards[deckName];
+            const dueCards = deck.filter(card => SM2.isDue(card)).length;
+            const masteredCards = deck.length - dueCards;
+            const totalCorrect = deck.reduce((sum, card) => sum + card.correctCount, 0);
+            const totalIncorrect = deck.reduce((sum, card) => sum + card.incorrectCount, 0);
+            
+            const avgEase = (deck.reduce((sum, card) => sum + card.easeFactor, 0) / deck.length).toFixed(2);
+            const avgInterval = Math.round(deck.reduce((sum, card) => sum + card.interval, 0) / deck.length);
+            
+            area.innerHTML = `
+                <div class="stats">
+                    <div class="stat-item">
+                        <div class="stat-value">${deck.length}</div>
+                        <div class="stat-label">Total Cards</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value">${dueCards}</div>
+                        <div class="stat-label">Due Today</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value">${masteredCards}</div>
+                        <div class="stat-label">Mastered</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value">${totalCorrect}</div>
+                        <div class="stat-label">Correct</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value">${totalIncorrect}</div>
+                        <div class="stat-label">Incorrect</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value">${avgEase}</div>
+                        <div class="stat-label">Avg Ease</div>
+                    </div>
+                </div>
+            `;
+        }
+        
+        // ==================== IMPORT/EXPORT ====================
+        function triggerImport() {
+            document.getElementById('importFile').click();
+        }
+        
+        document.getElementById('importFile').addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            if (!file) return;
+            
+            const reader = new FileReader();
+            reader.onload = (evt) => {
+                const content = evt.target.result;
+                const lines = content.split('\n');
+                const cards = [];
+                
+                lines.forEach(line => {
+                    const [q, a] = line.split('::');
+                    if (q && a) {
+                        cards.push(initializeCard({
+                            question: q.trim(),
+                            answer: a.trim()
+                        }));
+                    }
+                });
+                
+                if (cards.length > 0) {
+                    const deckName = prompt(`Import ${cards.length} cards as:`, `Imported_${new Date().toLocaleDateString()}`);
+                    if (deckName) {
+                        flashcards[deckName] = cards;
+                        saveToStorage();
+                        updateAllSelects();
+                        showAlert(`${cards.length} cards imported!`, 'success');
+                    }
+                } else {
+                    showAlert('No valid cards found (format: question::answer)', 'error');
+                }
+            };
+            reader.readAsText(file);
+        });
+        
+        function exportDeck() {
+            const deckName = document.getElementById('exportDeckSelect').value;
+            if (!deckName || !flashcards[deckName]) {
+                showAlert('Select a deck to export', 'error');
+                return;
+            }
+            
+            const lines = flashcards[deckName].map(card => `${card.question}::${card.answer}`);
+            const content = lines.join('\n');
+            const blob = new Blob([content], { type: 'text/plain' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `${deckName}.txt`;
+            a.click();
+            URL.revokeObjectURL(url);
+            showAlert('Deck exported!', 'success');
+        }
+        
+        function exportAllStats() {
+            const stats = {};
+            for (const [deckName, cards] of Object.entries(flashcards)) {
+                stats[deckName] = {
+                    total: cards.length,
+                    due: cards.filter(c => SM2.isDue(c)).length,
+                    mastered: cards.length - cards.filter(c => SM2.isDue(c)).length,
+                    totalCorrect: cards.reduce((s, c) => s + c.correctCount, 0),
+                    totalIncorrect: cards.reduce((s, c) => s + c.incorrectCount, 0)
+                };
+            }
+            
+            const content = JSON.stringify(stats, null, 2);
+            const blob = new Blob([content], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `flashcard_stats_${new Date().toISOString().split('T')[0]}.json`;
+            a.click();
+            URL.revokeObjectURL(url);
+            showAlert('Stats exported!', 'success');
+        }
+        
+        // ==================== DECK MANAGEMENT ====================
+        function mergeDecks() {
+            const deck1 = document.getElementById('mergeDeck1').value;
+            const deck2 = document.getElementById('mergeDeck2').value;
+            const newName = document.getElementById('mergeNewName').value.trim();
+            
+            if (!deck1 || !deck2 || !newName) {
+                showAlert('Select two decks and enter a new name', 'error');
+                return;
+            }
+            
+            if (deck1 === deck2) {
+                showAlert('Select two different decks', 'error');
+                return;
+            }
+            
+            if (flashcards[newName] && !confirm('Deck exists. Overwrite?')) {
+                return;
+            }
+            
+            flashcards[newName] = [...flashcards[deck1], ...flashcards[deck2]];
+            delete flashcards[deck1];
+            delete flashcards[deck2];
+            
+            saveToStorage();
+            updateAllSelects();
+            document.getElementById('mergeNewName').value = '';
+            showAlert(`Decks merged into "${newName}"!`, 'success');
+        }
+        
+        function deleteDeck() {
+            const deckName = document.getElementById('deleteDeckSelect').value;
+            if (!deckName) {
+                showAlert('Select a deck to delete', 'error');
+                return;
+            }
+            
+            if (confirm(`Delete "${deckName}" permanently?`)) {
+                delete flashcards[deckName];
+                saveToStorage();
+                updateAllSelects();
+                document.getElementById('deckContentsArea').innerHTML = '';
+                showAlert('Deck deleted', 'success');
+            }
+        }
+        
+        function showAllDecksInfo() {
+            const area = document.getElementById('allDecksInfo');
+            const deckNames = Object.keys(flashcards).sort();
+            
+            if (deckNames.length === 0) {
+                area.innerHTML = '<div class="alert info">No decks yet</div>';
+                return;
+            }
+            
+            area.innerHTML = '';
+            deckNames.forEach(deckName => {
+                const deck = flashcards[deckName];
+                const due = deck.filter(c => SM2.isDue(c)).length;
+                
+                const info = document.createElement('div');
+                info.className = 'card';
+                info.innerHTML = `
+                    <p><strong>${deckName}</strong></p>
+                    <p>Total: ${deck.length} | Due: ${due} | Mastered: ${deck.length - due}</p>
+                `;
+                area.appendChild(info);
+            });
+        }
+        
+        // ==================== INITIALIZATION ====================
+        document.addEventListener('DOMContentLoaded', () => {
+            setupTabs();
+            updateAllSelects();
+            showAllDecksInfo();
+            
+            document.getElementById('darkModeToggle').addEventListener('change', (e) => {
+                localStorage.setItem('darkMode', e.target.checked);
+                document.body.classList.toggle('dark-mode', e.target.checked);
+            });
+            
+            if (localStorage.getItem('darkMode') === 'true') {
+                document.getElementById('darkModeToggle').checked = true;
+                document.body.classList.add('dark-mode');
+            }
+            
+            document.getElementById('questionInput').focus();
+        });
+    </script>
+</body>
+</html>

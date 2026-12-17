@@ -1,0 +1,30 @@
+still :: nog
+when :: wanneer
+although :: hoewel
+unless :: tenzij
+that :: dat
+so that :: zodat
+while :: terwijl
+until :: totdat
+because :: omdat
+as soon as :: zodra
+because (due to) :: doordat
+before :: voordat
+both :: zowel
+to sit :: zitten
+box :: doos
+car :: auto
+basket :: mand
+blanket :: deken
+ball :: bal
+park :: park
+word :: woord
+paper :: papier
+tree :: boom
+to put :: zetten
+to lay :: leggen
+to put inside :: stoppen
+the ball is in the box :: de bal zit in de doos
+the book is on the table :: het boek ligt op de tafel
+the car is outside :: de auto staat buiten
+I put the book on the table :: ik leg het boek op de tafel

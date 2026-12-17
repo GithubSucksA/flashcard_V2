@@ -1,0 +1,43 @@
+cat :: kat
+animal :: dier
+dog :: hond
+bird :: vogel
+mouse :: muis
+person :: mens
+elephant :: olifant
+duck :: eend
+turtle :: schildpad
+horse :: paard
+rabbit :: konijn
+cow :: koe
+sheep :: schaap
+deer :: hert
+goose :: gans
+bear :: beer
+pig :: varken
+horn :: hoorn
+rhinoceros :: neushoorn
+tail :: staart
+crab :: krab
+spider :: spin
+cats :: katten
+dogs :: honden
+birds :: vogels
+mice :: muizen
+elephants :: olifanten
+ducks :: eenden
+turtles :: schildpadden
+horses :: paarden
+rabbits :: konijnen
+cows :: koeien
+sheep (plural) :: schapen
+deer (plural) :: herten
+geese :: ganzen
+bears :: beren
+pigs :: varkens
+crabs :: krabben
+spiders :: spinnen
+two :: twee
+two cats :: twee katten
+three dogs :: drie honden
+I have two cats :: ik heb twee katten

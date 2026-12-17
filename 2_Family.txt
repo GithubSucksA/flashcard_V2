@@ -1,0 +1,113 @@
+﻿dad :: pa
+mum :: ma
+grandpa :: opa
+grandma :: oma
+grandparents :: grootouders
+grandfather :: grootvader
+grandmother :: grootmoeder
+generations :: generaties
+nephew / cousin (male) :: neef
+uncles :: ooms
+niece / cousin (female) :: nicht
+aunts :: tantes
+born :: geboren
+grandson :: kleinzoon
+step- :: stief-
+half-brothers :: halfbroers
+in-law :: schoon-
+ex- :: ex-
+family tree :: stamboom
+yesterday :: gisteren
+played :: gespeeld
+it rained :: geregend
+worked :: gewerkt
+listened :: geluisterd
+cooked :: gekookt
+asked :: gevraagd
+waited :: gewacht
+put :: gezet
+made :: gemaakt
+I have been :: ik ben geweest
+cycled :: gefietst
+ran :: gerend
+stopped :: gestopt
+heard :: gehoord
+said :: gezegd
+never before :: nog nooit
+lived :: gewoond
+tried :: geprobeerd
+laid :: gelegd
+used :: gebruikt
+learned :: geleerd
+eaten :: gegeten
+seen :: gezien
+read :: gelezen
+written :: geschreven
+come :: gekomen
+slept :: geslapen
+stood :: gestaan
+after :: nadat
+been :: geweest
+gone :: gegaan
+understood :: begrepen
+brought :: gebracht
+drunk :: gedronken
+swum :: gezwommen
+chosen :: gekozen
+this morning :: vanochtend
+walked :: gelopen
+begun :: begonnen
+bought :: gekocht
+ago :: geleden
+received :: gekregen
+done :: gedaan
+had :: gehad
+searched :: gezocht
+previous :: vorige
+become :: geworden
+given :: gegeven
+arrived :: aangekomen
+thought :: gedacht
+euro :: euro
+cent :: cent
+it costs :: het kost
+he sells :: hij verkoopt
+shop :: winkel
+for sale :: te koop
+free :: gratis
+supermarket :: supermarkt
+groceries :: boodschappen
+butcher's shop :: slagerij
+market :: markt
+bakery :: bakkerij
+shopping cart :: winkelwagen
+price :: prijs
+to rent :: huren
+he pays :: hij betaalt
+to exchange :: ruilen
+to order :: bestellen
+to lend :: lenen
+cash register :: kassa
+queue :: rij
+percent :: procent
+sale :: uitverkoop
+worth :: waard
+discount :: korting
+clothing store :: kledingzaak
+fitting room :: paskamer
+brand :: merk
+to fit :: passen
+department store :: warenhuis
+departments :: afdelingen
+debit card :: pinpas
+to pay by card :: pinnen
+bill :: rekening
+receipt :: bon
+cash :: contant
+credit card :: creditcard
+wallet :: portemonnee
+I am going shopping :: ik ga boodschappen doen
+how much does it cost :: hoeveel kost het
+I would like to pay :: ik wil graag betalen
+can I pay by card :: kan ik pinnen
+the shop is open :: de winkel is open

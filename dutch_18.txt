@@ -1,0 +1,39 @@
+writer :: schrijver
+female writer :: schrijfster
+job :: baan
+student (male) :: student
+student (female) :: studente
+work :: werk
+career :: carrière
+models :: modellen
+artist (male) :: kunstenaar
+artist (female) :: kunstenares
+employee :: werknemer
+employers :: werkgevers
+lawyers :: advocaten
+doctor :: dokter
+staff :: personeel
+secretary (female) :: secretaresse
+secretary (male) :: secretaris
+mayor :: burgemeester
+boss :: baas
+profession :: beroep
+farmer :: boer
+architect :: architect
+waiter :: ober
+waitresses :: serveersters
+cook :: kok
+engineers :: ingenieurs
+captain :: kapitein
+guard :: bewaker
+actor :: acteur
+actress :: actrice
+bakers :: bakkers
+director :: directeur
+soldier :: soldaat
+butcher :: slager
+veterinarian :: dierenarts
+pilot :: piloot
+I am a student :: ik ben student
+she is a doctor :: zij is dokter
+he works as a teacher :: hij werkt als leraar

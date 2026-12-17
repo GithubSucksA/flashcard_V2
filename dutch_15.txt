@@ -1,0 +1,43 @@
+good :: goed
+quietly :: rustig
+already :: al
+quickly :: snel
+slowly :: langzaam
+then :: dan
+also :: ook
+still :: nog
+very :: heel
+continuously :: steeds
+usually :: meestal
+like this :: zo
+almost :: bijna
+completely :: helemaal
+often :: vaak
+only :: alleen
+again :: weer
+together :: samen
+gladly :: graag
+later (soon) :: straks
+suddenly :: opeens
+away :: weg
+immediately :: meteen
+everyone / everything :: allemaal
+self :: zelf
+finally :: eindelijk
+I often go there :: ik ga daar vaak heen
+we usually eat together :: we eten meestal samen
+I am already home :: ik ben al thuis
+I will come later :: ik kom straks
+night :: nacht
+afternoon :: middag
+time :: tijd
+day :: dag
+morning :: ochtend
+evening :: avond
+today :: vandaag
+tomorrow :: morgen
+tonight :: vanavond
+always :: altijd
+this afternoon :: vanmiddag
+clock :: klok
+during the day :: overdag

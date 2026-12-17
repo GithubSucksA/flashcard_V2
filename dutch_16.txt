@@ -1,0 +1,41 @@
+hour :: uur
+quarter of an hour :: kwartier
+what time :: hoe laat
+quarter :: kwart
+past :: over
+to (time) :: voor
+half :: half
+until :: tot
+minutes :: minuten
+second :: seconde
+late :: laat
+early :: vroeg
+time (occasion) :: keer
+per :: per
+how long :: hoelang
+to last :: duren
+moments :: momenten
+long :: lang
+later :: later
+earlier :: eerder
+what time is it :: hoe laat is het
+it is three o'clock :: het is drie uur
+it is half past two :: het is half drie
+it is a quarter past three :: het is kwart over drie
+it is a quarter to four :: het is kwart voor vier
+I work today :: ik werk vandaag
+I am going tomorrow :: ik ga morgen
+never :: nooit
+nobody :: niemand
+nothing :: niets
+nowhere :: nergens
+neither / nor :: noch
+nothing (informal) :: niks
+anymore :: meer
+not yet :: nog niet
+not at all :: helemaal niet
+not a single :: geen enkel
+not even :: niet eens
+he never works :: hij werkt nooit
+nobody is here :: niemand is hier
+I have nothing :: ik heb niets

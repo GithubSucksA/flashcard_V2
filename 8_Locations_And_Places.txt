@@ -1,0 +1,201 @@
+﻿still :: nog
+when :: wanneer
+although :: hoewel
+unless :: tenzij
+that :: dat
+so that :: zodat
+while :: terwijl
+until :: totdat
+because :: omdat
+as soon as :: zodra
+because (due to) :: doordat
+before :: voordat
+both :: zowel
+to sit :: zitten
+box :: doos
+car :: auto
+basket :: mand
+blanket :: deken
+ball :: bal
+park :: park
+word :: woord
+paper :: papier
+tree :: boom
+to put :: zetten
+to lay :: leggen
+to put inside :: stoppen
+the ball is in the box :: de bal zit in de doos
+the book is on the table :: het boek ligt op de tafel
+the car is outside :: de auto staat buiten
+I put the book on the table :: ik leg het boek op de tafel
+beach :: strand
+city :: stad
+building :: gebouw
+buildings :: gebouwen
+hotel :: hotel
+cities :: steden
+restaurant :: restaurant
+restaurants :: restaurants
+address :: adres
+route :: route
+street :: straat
+village :: dorp
+places :: plekken
+place :: plaats
+around :: om
+at home :: thuis
+centre :: centrum
+station :: station
+location :: locatie
+office :: kantoor
+estate :: landgoed
+bank :: bank
+bar :: bar
+harbour :: haven
+harbours :: havens
+library :: bibliotheek
+square :: plein
+ground :: grond
+corner :: hoek
+windmill :: windmolen
+farm :: boerderij
+everywhere :: overal
+somewhere :: ergens
+prison :: gevangenis
+airport :: vliegveld
+neighbourhood :: buurt
+inside :: binnen
+outside :: buiten
+where is the station :: waar is het station
+where is the supermarket :: waar is de supermarkt
+I live in the city :: ik woon in de stad
+the hotel is near the station :: het hotel is bij het station
+the library is in the centre :: de bibliotheek is in het centrum
+hour :: uur
+quarter of an hour :: kwartier
+what time :: hoe laat
+quarter :: kwart
+past :: over
+to (time) :: voor
+half :: half
+until :: tot
+minutes :: minuten
+second :: seconde
+late :: laat
+early :: vroeg
+time (occasion) :: keer
+per :: per
+how long :: hoelang
+to last :: duren
+moments :: momenten
+long :: lang
+later :: later
+earlier :: eerder
+what time is it :: hoe laat is het
+it is three o'clock :: het is drie uur
+it is half past two :: het is half drie
+it is a quarter past three :: het is kwart over drie
+it is a quarter to four :: het is kwart voor vier
+I work today :: ik werk vandaag
+I am going tomorrow :: ik ga morgen
+never :: nooit
+nobody :: niemand
+nothing :: niets
+nowhere :: nergens
+neither / nor :: noch
+nothing (informal) :: niks
+anymore :: meer
+not yet :: nog niet
+not at all :: helemaal niet
+not a single :: geen enkel
+not even :: niet eens
+he never works :: hij werkt nooit
+nobody is here :: niemand is hier
+I have nothing :: ik heb niets
+to look :: kijken
+he looks :: hij kijkt
+eyes :: ogen
+to look like :: lijken
+photos :: foto's
+to view :: bekijken
+view :: uitzicht
+to listen :: luisteren
+music :: muziek
+sounds :: geluiden
+ears :: oren
+noise :: lawaai
+to sound :: klinken
+voice :: stem
+to taste :: proeven
+tastes :: smaken
+tongue :: tong
+mouth :: mond
+taste :: smaak
+disgusting :: vies
+to smell :: ruiken
+nose :: neus
+smell :: geur
+perfume :: parfum
+to stink :: stinken
+beautiful :: mooi
+ugly :: lelijk
+loud :: hard
+soft :: zacht
+to feel :: voelen
+I hear music :: ik hoor muziek
+the food tastes good :: het eten smaakt lekker
+the perfume smells nice :: het parfum ruikt lekker
+the music is loud :: de muziek is hard
+problem :: probleem
+money :: geld
+party :: feest
+there :: er
+pieces :: stukjes
+bottle :: fles
+toilet :: wc
+things :: dingen
+to play :: spelen
+pencil :: potlood
+phones :: telefoons
+chair :: stoel
+what :: wat
+who :: wie
+writer :: schrijver
+female writer :: schrijfster
+job :: baan
+student (male) :: student
+student (female) :: studente
+work :: werk
+career :: carriÃ¨re
+models :: modellen
+artist (male) :: kunstenaar
+artist (female) :: kunstenares
+employee :: werknemer
+employers :: werkgevers
+lawyers :: advocaten
+doctor :: dokter
+staff :: personeel
+secretary (female) :: secretaresse
+secretary (male) :: secretaris
+mayor :: burgemeester
+boss :: baas
+profession :: beroep
+farmer :: boer
+architect :: architect
+waiter :: ober
+waitresses :: serveersters
+cook :: kok
+engineers :: ingenieurs
+captain :: kapitein
+guard :: bewaker
+actor :: acteur
+actress :: actrice
+bakers :: bakkers
+director :: directeur
+soldier :: soldaat
+butcher :: slager
+veterinarian :: dierenarts
+pilot :: piloot
+I am a student :: ik ben student
+she is a doctor :: zij is dokter
+he works as a teacher :: hij werkt als leraar

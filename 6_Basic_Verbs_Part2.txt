@@ -1,0 +1,106 @@
+﻿to walk :: lopen
+I walk :: ik loop
+you walk :: jij loopt
+he walks :: hij loopt
+we walk :: wij lopen
+to write :: schrijven
+I write :: ik schrijf
+you write :: jij schrijft
+he writes :: hij schrijft
+we write :: wij schrijven
+to swim :: zwemmen
+I swim :: ik zwem
+you swim :: jij zwemt
+he swims :: hij zwemt
+to cook :: koken
+I cook :: ik kook
+you cook :: jij kookt
+he cooks :: hij kookt
+to come :: komen
+I come :: ik kom
+you come :: jij komt
+he comes :: hij komt
+to sleep :: slapen
+I sleep :: ik slaap
+you sleep :: jij slaapt
+he sleeps :: hij slaapt
+to play :: spelen
+I play :: ik speel
+you play :: jij speelt
+he plays :: hij speelt
+to want :: willen
+I want :: ik wil
+you want :: jij wilt
+he wants :: hij wil
+to hear :: horen
+I hear :: ik hoor
+you hear :: jij hoort
+to see :: zien
+I see :: ik zie
+you see :: jij ziet
+he sees :: hij ziet
+to make :: maken
+he makes :: hij maakt
+to give :: geven
+he gives :: hij geeft
+to know :: kennen
+he knows :: hij kent
+to go :: gaan
+big :: groot
+small :: klein
+large :: groot
+little :: klein
+long :: lang
+short :: kort
+fast :: snel
+slow :: langzaam
+good :: goed
+bad :: slecht
+strong :: sterk
+weak :: zwak
+heavy :: zwaar
+light (weight) :: licht
+young :: jong
+new :: nieuw
+old :: oud
+nice :: leuk
+difficult :: moeilijk
+easy :: makkelijk
+cheap :: goedkoop
+expensive :: duur
+full :: vol
+empty :: leeg
+important :: belangrijk
+fresh :: vers
+warm :: warm
+cold :: koud
+interesting :: interessant
+quiet :: rustig
+clean :: schoon
+neat :: netjes
+the big dog :: de grote hond
+the small cat :: de kleine kat
+the long road :: de lange weg
+the fast car :: de snelle auto
+the good book :: het goede boek
+the old man :: de oude man
+the young woman :: de jonge vrouw
+the expensive car :: de dure auto
+the fresh bread :: het verse brood
+the cold water :: het koude water
+her :: haar
+him :: hem
+me :: mij
+me (informal object) :: me
+it :: het
+you (object) :: jou
+us :: ons
+you (informal object) :: je
+them :: ze
+their (object) :: hen
+you (plural object) :: jullie
+I see him :: ik zie hem
+I know her :: ik ken haar
+he sees me :: hij ziet mij
+she knows you :: zij kent jou
+we see them :: wij zien ze

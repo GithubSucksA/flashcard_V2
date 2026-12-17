@@ -1,0 +1,39 @@
+orange :: oranje
+green :: groen
+grey :: grijs
+pink :: roze
+white :: wit
+brown :: bruin
+blue :: blauw
+yellow :: geel
+black :: zwart
+colours :: kleuren
+red :: rood
+colourful :: kleurrijk
+purple :: paars
+flags :: vlaggen
+dark :: donker
+in :: in
+to :: naar
+on :: op
+the Netherlands :: Nederland
+to live :: wonen
+he lives :: hij woont
+Belgium :: België
+for :: voor
+next to :: naast
+from :: uit
+with :: met
+between :: tussen
+near :: bij
+after :: na
+under :: onder
+through :: door
+over :: over
+at :: aan
+against :: tegen
+behind :: achter
+during :: tijdens
+without :: zonder
+because of :: vanwege
+table :: tafel

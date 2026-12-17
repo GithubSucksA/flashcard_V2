@@ -1,0 +1,20 @@
+﻿I am a man :: Ik ben een man
+She is a woman :: Zij is een vrouw
+I drink water :: Ik drink water
+We eat bread :: Wij eten brood
+They drink milk :: Zij drinken melk
+I see the man :: Ik zie de man
+She likes the food :: Zij houdt van het eten
+He eats the apple :: Hij eet de appel
+We drink orange juice :: Wij drinken sinaasappelsap
+My mother drinks tea :: Mijn moeder drinkt thee
+My father eats bread :: Mijn vader eet brood
+I have one apple :: Ik heb een appel
+They have three oranges :: Zij hebben drie sinaasappels
+She has the green apple :: Zij heeft de groene appel
+I read the book :: Ik lees het boek
+He writes the letter :: Hij schrijft de brief
+We speak Dutch :: Wij spreken Nederlands
+They understand the word :: Zij begrijpen het woord
+I want water :: Ik wil water
+She wants bread :: Zij wil brood

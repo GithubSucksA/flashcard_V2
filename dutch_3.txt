@@ -1,0 +1,40 @@
+I speak English :: ik spreek Engels
+I speak Dutch :: ik spreek Nederlands
+I speak a little Dutch :: ik spreek een beetje Nederlands
+not :: niet
+no (as a negative determiner) :: geen
+I do not eat :: ik eet niet
+I do not drink milk :: ik drink geen melk
+fish :: vis
+wine :: wijn
+tea :: thee
+coffee :: koffie
+egg :: ei
+chicken :: kip
+sugar :: suiker
+lunch :: middageten
+breakfast :: ontbijt
+cheese :: kaas
+fruit :: fruit
+pasta :: pasta
+beer :: bier
+tomato :: tomaat
+strawberry :: aardbei
+orange (fruit) :: sinaasappel
+banana :: banaan
+tasty :: lekker
+dinner :: avondeten
+soup :: soep
+meat :: vlees
+meal :: maaltijd
+vegetable :: groente
+pepper :: peper
+plate :: bord
+thirst :: dorst
+hunger :: honger
+salt :: zout
+glass :: glas
+I am hungry :: ik heb honger
+I am thirsty :: ik heb dorst
+the coffee is good :: de koffie is lekker
+the food is tasty :: het eten is lekker

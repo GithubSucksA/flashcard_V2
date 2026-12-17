@@ -1,0 +1,47 @@
+can :: kan
+you can (formal) :: kunt
+to want :: willen
+I want :: ik wil
+you want :: jij wilt
+to be able to :: kunnen
+may :: mag
+must :: moeten
+to be allowed to :: mogen
+to stay :: blijven
+he comes :: hij komt
+to let :: laten
+to see :: zien
+to hear :: horen
+I can speak Dutch :: ik kan Nederlands spreken
+you may come in :: je mag binnenkomen
+I must work :: ik moet werken
+key :: sleutel
+rooms :: kamers
+garden :: tuin
+window :: raam
+door :: deur
+lock :: slot
+living room :: woonkamer
+bedrooms :: slaapkamers
+bathroom :: badkamer
+wall :: muur
+floor :: vloer
+kitchen :: keuken
+cupboard :: kast
+drawer :: lade
+lamp :: lamp
+objects :: voorwerpen
+furniture :: meubels
+desk :: bureau
+pillows :: kussens
+sofa :: bank
+sheet :: laken
+carpet :: tapijt
+bed :: bed
+curtain :: gordijn
+bell :: bel
+mirror :: spiegel
+bin :: vuilnisbak
+vacuum cleaner :: stofzuiger
+waste :: afval
+broom :: bezem

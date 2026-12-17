@@ -1,0 +1,48 @@
+to walk :: lopen
+I walk :: ik loop
+you walk :: jij loopt
+he walks :: hij loopt
+we walk :: wij lopen
+to write :: schrijven
+I write :: ik schrijf
+you write :: jij schrijft
+he writes :: hij schrijft
+we write :: wij schrijven
+to swim :: zwemmen
+I swim :: ik zwem
+you swim :: jij zwemt
+he swims :: hij zwemt
+to cook :: koken
+I cook :: ik kook
+you cook :: jij kookt
+he cooks :: hij kookt
+to come :: komen
+I come :: ik kom
+you come :: jij komt
+he comes :: hij komt
+to sleep :: slapen
+I sleep :: ik slaap
+you sleep :: jij slaapt
+he sleeps :: hij slaapt
+to play :: spelen
+I play :: ik speel
+you play :: jij speelt
+he plays :: hij speelt
+to want :: willen
+I want :: ik wil
+you want :: jij wilt
+he wants :: hij wil
+to hear :: horen
+I hear :: ik hoor
+you hear :: jij hoort
+to see :: zien
+I see :: ik zie
+you see :: jij ziet
+he sees :: hij ziet
+to make :: maken
+he makes :: hij maakt
+to give :: geven
+he gives :: hij geeft
+to know :: kennen
+he knows :: hij kent
+to go :: gaan

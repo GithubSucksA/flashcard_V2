@@ -1,0 +1,39 @@
+my :: mijn
+your :: jouw
+his :: zijn
+her (possessive) :: haar
+our :: onze
+their :: hun
+your (plural possessive) :: jullie
+your (formal possessive) :: uw
+of :: van
+name :: naam
+my name :: mijn naam
+your name :: jouw naam
+his name :: zijn naam
+her name :: haar naam
+our house :: ons huis
+their family :: hun familie
+my book :: mijn boek
+your car :: jouw auto
+but :: maar
+because :: want
+or :: of
+so :: dus
+and :: en
+enough :: genoeg
+everyone :: iedereen
+someone :: iemand
+something :: iets
+everything :: alles
+few :: weinig
+all :: alle
+much :: veel
+some :: sommige
+different :: verschillende
+various :: allerlei
+a couple :: een paar
+what :: wat
+every :: elke
+some (a few) :: enkele
+each :: iedere

@@ -1,0 +1,203 @@
+﻿can :: kan
+you can (formal) :: kunt
+to want :: willen
+I want :: ik wil
+you want :: jij wilt
+to be able to :: kunnen
+may :: mag
+must :: moeten
+to be allowed to :: mogen
+to stay :: blijven
+he comes :: hij komt
+to let :: laten
+to see :: zien
+to hear :: horen
+I can speak Dutch :: ik kan Nederlands spreken
+you may come in :: je mag binnenkomen
+I must work :: ik moet werken
+key :: sleutel
+rooms :: kamers
+garden :: tuin
+window :: raam
+door :: deur
+lock :: slot
+living room :: woonkamer
+bedrooms :: slaapkamers
+bathroom :: badkamer
+wall :: muur
+floor :: vloer
+kitchen :: keuken
+cupboard :: kast
+drawer :: lade
+lamp :: lamp
+objects :: voorwerpen
+furniture :: meubels
+desk :: bureau
+pillows :: kussens
+sofa :: bank
+sheet :: laken
+carpet :: tapijt
+bed :: bed
+curtain :: gordijn
+bell :: bel
+mirror :: spiegel
+bin :: vuilnisbak
+vacuum cleaner :: stofzuiger
+waste :: afval
+broom :: bezem
+the key is on the table :: de sleutel ligt op de tafel
+the door is open :: de deur is open
+the kitchen is small :: de keuken is klein
+hands :: handen
+body :: lichaam
+heads :: hoofden
+blood :: bloed
+care :: zorg
+hair :: haar
+heart :: hart
+skin :: huid
+neck :: nek
+face :: gezicht
+arm :: arm
+feet :: voeten
+legs :: benen
+brains :: hersenen
+fingers :: vingers
+back :: rug
+teeth :: tanden
+lips :: lippen
+throat :: keel
+chest :: borst
+body part :: lichaamsdeel
+bones :: botten
+belly :: buik
+stomach :: maag
+knees :: knieÃ«n
+toes :: tenen
+shoulder :: schouder
+to study :: studeren
+he talks :: hij praat
+to run :: rennen
+to wait :: wachten
+to choose :: kiezen
+I bring :: ik breng
+to understand :: begrijpen
+to follow :: volgen
+he asks :: hij vraagt
+I take :: ik pak
+to hope :: hopen
+to fetch :: halen
+to stop :: stoppen
+to believe :: geloven
+to change :: veranderen
+to show :: tonen
+to forget :: vergeten
+to begin :: beginnen
+to hang :: hangen
+to happen :: gebeuren
+to push :: duwen
+to pull :: trekken
+to open :: openen
+to lead :: leiden
+twenty-one :: eenentwintig
+twenty-two :: tweeÃ«ntwintig
+twenty-three :: drieÃ«ntwintig
+twenty-four :: vierentwintig
+twenty-five :: vijfentwintig
+twenty-six :: zesentwintig
+twenty-seven :: zevenentwintig
+twenty-eight :: achtentwintig
+twenty-nine :: negenentwintig
+thirty :: dertig
+forty :: veertig
+fifty :: vijftig
+sixty :: zestig
+seventy :: zeventig
+eighty :: tachtig
+ninety :: negentig
+hundred :: honderd
+thousand :: duizend
+million :: miljoen
+sum :: som
+average :: gemiddelde
+he counts :: hij telt
+majority :: meerderheid
+so much :: zoveel
+total :: totaal
+half :: helft
+Monday :: maandag
+Tuesday :: dinsdag
+Wednesday :: woensdag
+Thursday :: donderdag
+Friday :: vrijdag
+Saturday :: zaterdag
+Sunday :: zondag
+week :: week
+weeks :: weken
+year :: jaar
+years :: jaren
+weekend :: weekend
+month :: maand
+months :: maanden
+calendar :: kalender
+date :: datum
+January :: januari
+February :: februari
+March :: maart
+April :: april
+May :: mei
+June :: juni
+July :: juli
+August :: augustus
+September :: september
+October :: oktober
+November :: november
+December :: december
+summer :: zomer
+spring :: lente
+season :: seizoen
+seasons :: seizoenen
+winter :: winter
+autumn :: herfst
+period :: periode
+century :: eeuw
+centuries :: eeuwen
+decades :: decennia
+birthday :: verjaardag
+age :: leeftijd
+future :: toekomst
+past :: verleden
+today is Monday :: vandaag is het maandag
+my birthday is in May :: mijn verjaardag is in mei
+we are working :: wij zijn aan het werken
+I am reading :: ik ben aan het lezen
+he is swimming :: hij is aan het zwemmen
+she is cooking :: zij is aan het koken
+they are playing :: zij zijn aan het spelen
+I am cycling :: ik ben aan het fietsen
+we are waiting :: wij zijn aan het wachten
+according to :: volgens
+since :: sinds
+thanks to :: dankzij
+except :: behalve
+despite :: ondanks
+opposite :: tegenover
+past / beyond :: voorbij
+from (starting point) :: vanaf
+along :: langs
+around :: rondom
+in contrast to :: in tegenstelling tot
+instead of :: in plaats van
+by means of :: door middel van
+up to and including :: tot en met
+close to :: dicht bij
+towards :: heen
+over :: overheen
+to (direction) :: toe
+underneath :: onderdoor
+marriage :: huwelijk
+husband :: echtgenoot
+wife :: echtgenote
+divorced :: gescheiden
+married :: getrouwd
+wedding :: bruiloft

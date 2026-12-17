@@ -1,0 +1,34 @@
+I read the newspaper :: ik lees de krant
+I drink water :: ik drink water
+we eat bread :: wij eten brood
+we have a book :: wij hebben een boek
+we have :: wij hebben
+I have :: ik heb
+you have :: jij hebt
+he has :: hij heeft
+she has :: zij heeft
+they have :: zij hebben
+to have :: hebben
+well :: wel
+but :: maar
+also :: ook
+we :: wij
+I wear :: ik draag
+you wear :: jij draagt
+he wears :: hij draagt
+to wear :: dragen
+clothes :: kleren
+shoes :: schoenen
+trousers :: broeken
+dress :: jurk
+coats :: jassen
+socks :: sokken
+sweater :: trui
+skirts :: rokken
+hat :: hoed
+shirt :: hemd
+bag :: tas
+glasses :: brillen
+suit :: pak
+clogs :: klompen
+underwear :: ondergoed

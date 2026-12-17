@@ -1,0 +1,47 @@
+you (plural) :: jullie
+we :: wij
+they :: ze
+women :: vrouwen
+men :: mannen
+girls :: meisjes
+boys :: jongens
+children :: kinderen
+to read :: lezen
+I read :: ik lees
+you read :: jij leest
+he reads :: hij leest
+we read :: wij lezen
+newspaper :: krant
+the newspaper :: de krant
+menu :: menu
+book :: boek
+the book :: het boek
+to speak :: spreken
+I speak :: ik spreek
+you speak :: jij spreekt
+he speaks :: hij spreekt
+we speak :: wij spreken
+Dutch :: Nederlands
+English :: Engels
+hello :: hallo
+hi :: hoi
+good morning :: goedemorgen
+good afternoon :: goedemiddag
+good day :: goedendag
+good evening :: goedenavond
+good night :: welterusten
+goodbye :: doei
+bye :: dag
+see you later :: tot ziens
+thank you :: dank je
+thank you very much :: dank je wel
+thanks :: bedankt
+please :: alsjeblieft
+yes :: ja
+no :: nee
+sorry :: sorry
+excuse me :: pardon
+I am sorry :: het spijt me
+good :: goed
+how are you :: hoe gaat het
+a little :: een beetje

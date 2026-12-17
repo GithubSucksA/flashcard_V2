@@ -1,0 +1,152 @@
+﻿my :: mijn
+your :: jouw
+his :: zijn
+her (possessive) :: haar
+our :: onze
+their :: hun
+your (plural possessive) :: jullie
+your (formal possessive) :: uw
+of :: van
+name :: naam
+my name :: mijn naam
+your name :: jouw naam
+his name :: zijn naam
+her name :: haar naam
+our house :: ons huis
+their family :: hun familie
+my book :: mijn boek
+your car :: jouw auto
+but :: maar
+because :: want
+or :: of
+so :: dus
+and :: en
+enough :: genoeg
+everyone :: iedereen
+someone :: iemand
+something :: iets
+everything :: alles
+few :: weinig
+all :: alle
+much :: veel
+some :: sommige
+different :: verschillende
+various :: allerlei
+a couple :: een paar
+what :: wat
+every :: elke
+some (a few) :: enkele
+each :: iedere
+formal you :: u
+your (formal) :: uw
+please (formal) :: alstublieft
+sir :: meneer
+madam :: mevrouw
+thank you (formal) :: dank u wel
+parents :: ouders
+mothers :: moeders
+mother :: moeder
+father :: vader
+house :: huis
+families :: families
+baby :: baby
+babies :: baby's
+sisters :: zussen
+brother :: broer
+son :: zoon
+daughter :: dochter
+husband :: man
+wife :: vrouw
+pets :: huisdieren
+family :: gezin
+friend :: vriend
+female friends :: vriendinnen
+now :: nu
+sometimes :: soms
+there :: daar
+here :: hier
+maybe :: misschien
+I am here :: ik ben hier
+he is there :: hij is daar
+sometimes we eat :: soms eten we
+now I am working :: nu werk ik
+he receives :: hij krijgt
+I live in the Netherlands :: ik woon in Nederland
+she lives in Belgium :: zij woont in BelgiÃ«
+the book is on the table :: het boek ligt op de tafel
+who :: wie
+where :: waar
+what :: wat
+why :: waarom
+how :: hoe
+whose :: wiens
+which :: welk
+which (common gender) :: welke
+how many :: hoeveel
+when :: wanneer
+to ask :: vragen
+question :: vraag
+to do :: doen
+answer :: antwoord
+he asks :: hij vraagt
+he asks a question :: hij stelt een vraag
+to stand :: staan
+he thinks :: hij denkt
+to say :: zeggen
+he works :: hij werkt
+to learn :: leren
+to help :: helpen
+necessary :: nodig
+to use :: gebruiken
+he buys :: hij koopt
+he takes :: hij neemt
+to become :: worden
+to know :: weten
+I stay :: ik blijf
+it rains :: het regent
+I find :: ik vind
+to cycle :: fietsen
+to search :: zoeken
+good :: goed
+quietly :: rustig
+already :: al
+quickly :: snel
+slowly :: langzaam
+then :: dan
+also :: ook
+still :: nog
+very :: heel
+continuously :: steeds
+usually :: meestal
+like this :: zo
+almost :: bijna
+completely :: helemaal
+often :: vaak
+only :: alleen
+again :: weer
+together :: samen
+gladly :: graag
+later (soon) :: straks
+suddenly :: opeens
+away :: weg
+immediately :: meteen
+everyone / everything :: allemaal
+self :: zelf
+finally :: eindelijk
+I often go there :: ik ga daar vaak heen
+we usually eat together :: we eten meestal samen
+I am already home :: ik ben al thuis
+I will come later :: ik kom straks
+night :: nacht
+afternoon :: middag
+time :: tijd
+day :: dag
+morning :: ochtend
+evening :: avond
+today :: vandaag
+tomorrow :: morgen
+tonight :: vanavond
+always :: altijd
+this afternoon :: vanmiddag
+clock :: klok
+during the day :: overdag

@@ -1,0 +1,33 @@
+formal you :: u
+your (formal) :: uw
+please (formal) :: alstublieft
+sir :: meneer
+madam :: mevrouw
+thank you (formal) :: dank u wel
+parents :: ouders
+mothers :: moeders
+mother :: moeder
+father :: vader
+house :: huis
+families :: families
+baby :: baby
+babies :: baby's
+sisters :: zussen
+brother :: broer
+son :: zoon
+daughter :: dochter
+husband :: man
+wife :: vrouw
+pets :: huisdieren
+family :: gezin
+friend :: vriend
+female friends :: vriendinnen
+now :: nu
+sometimes :: soms
+there :: daar
+here :: hier
+maybe :: misschien
+I am here :: ik ben hier
+he is there :: hij is daar
+sometimes we eat :: soms eten we
+now I am working :: nu werk ik

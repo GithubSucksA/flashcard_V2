@@ -1,0 +1,77 @@
+﻿cat :: kat
+animal :: dier
+dog :: hond
+bird :: vogel
+mouse :: muis
+person :: mens
+elephant :: olifant
+duck :: eend
+turtle :: schildpad
+horse :: paard
+rabbit :: konijn
+cow :: koe
+sheep :: schaap
+deer :: hert
+goose :: gans
+bear :: beer
+pig :: varken
+horn :: hoorn
+rhinoceros :: neushoorn
+tail :: staart
+crab :: krab
+spider :: spin
+cats :: katten
+dogs :: honden
+birds :: vogels
+mice :: muizen
+elephants :: olifanten
+ducks :: eenden
+turtles :: schildpadden
+horses :: paarden
+rabbits :: konijnen
+cows :: koeien
+sheep (plural) :: schapen
+deer (plural) :: herten
+geese :: ganzen
+bears :: beren
+pigs :: varkens
+crabs :: krabben
+spiders :: spinnen
+two :: twee
+two cats :: twee katten
+three dogs :: drie honden
+I have two cats :: ik heb twee katten
+I read the newspaper :: ik lees de krant
+I drink water :: ik drink water
+we eat bread :: wij eten brood
+we have a book :: wij hebben een boek
+we have :: wij hebben
+I have :: ik heb
+you have :: jij hebt
+he has :: hij heeft
+she has :: zij heeft
+they have :: zij hebben
+to have :: hebben
+well :: wel
+but :: maar
+also :: ook
+we :: wij
+I wear :: ik draag
+you wear :: jij draagt
+he wears :: hij draagt
+to wear :: dragen
+clothes :: kleren
+shoes :: schoenen
+trousers :: broeken
+dress :: jurk
+coats :: jassen
+socks :: sokken
+sweater :: trui
+skirts :: rokken
+hat :: hoed
+shirt :: hemd
+bag :: tas
+glasses :: brillen
+suit :: pak
+clogs :: klompen
+underwear :: ondergoed

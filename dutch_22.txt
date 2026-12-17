@@ -1,0 +1,48 @@
+summer :: zomer
+spring :: lente
+season :: seizoen
+seasons :: seizoenen
+winter :: winter
+autumn :: herfst
+period :: periode
+century :: eeuw
+centuries :: eeuwen
+decades :: decennia
+birthday :: verjaardag
+age :: leeftijd
+future :: toekomst
+past :: verleden
+today is Monday :: vandaag is het maandag
+my birthday is in May :: mijn verjaardag is in mei
+we are working :: wij zijn aan het werken
+I am reading :: ik ben aan het lezen
+he is swimming :: hij is aan het zwemmen
+she is cooking :: zij is aan het koken
+they are playing :: zij zijn aan het spelen
+I am cycling :: ik ben aan het fietsen
+we are waiting :: wij zijn aan het wachten
+according to :: volgens
+since :: sinds
+thanks to :: dankzij
+except :: behalve
+despite :: ondanks
+opposite :: tegenover
+past / beyond :: voorbij
+from (starting point) :: vanaf
+along :: langs
+around :: rondom
+in contrast to :: in tegenstelling tot
+instead of :: in plaats van
+by means of :: door middel van
+up to and including :: tot en met
+close to :: dicht bij
+towards :: heen
+over :: overheen
+to (direction) :: toe
+underneath :: onderdoor
+marriage :: huwelijk
+husband :: echtgenoot
+wife :: echtgenote
+divorced :: gescheiden
+married :: getrouwd
+wedding :: bruiloft

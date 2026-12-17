@@ -1,0 +1,54 @@
+the key is on the table :: de sleutel ligt op de tafel
+the door is open :: de deur is open
+the kitchen is small :: de keuken is klein
+hands :: handen
+body :: lichaam
+heads :: hoofden
+blood :: bloed
+care :: zorg
+hair :: haar
+heart :: hart
+skin :: huid
+neck :: nek
+face :: gezicht
+arm :: arm
+feet :: voeten
+legs :: benen
+brains :: hersenen
+fingers :: vingers
+back :: rug
+teeth :: tanden
+lips :: lippen
+throat :: keel
+chest :: borst
+body part :: lichaamsdeel
+bones :: botten
+belly :: buik
+stomach :: maag
+knees :: knieën
+toes :: tenen
+shoulder :: schouder
+to study :: studeren
+he talks :: hij praat
+to run :: rennen
+to wait :: wachten
+to choose :: kiezen
+I bring :: ik breng
+to understand :: begrijpen
+to follow :: volgen
+he asks :: hij vraagt
+I take :: ik pak
+to hope :: hopen
+to fetch :: halen
+to stop :: stoppen
+to believe :: geloven
+to change :: veranderen
+to show :: tonen
+to forget :: vergeten
+to begin :: beginnen
+to hang :: hangen
+to happen :: gebeuren
+to push :: duwen
+to pull :: trekken
+to open :: openen
+to lead :: leiden

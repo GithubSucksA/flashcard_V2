@@ -1,0 +1,44 @@
+man :: man
+woman :: vrouw
+I :: ik
+I am :: ik ben
+you :: jij
+you are :: jij bent
+he :: hij
+she :: zij
+we :: wij
+they :: zij
+boy :: jongen
+girl :: meisje
+child :: kind
+a / an :: een
+the (common gender) :: de
+the (neuter gender) :: het
+and :: en
+or :: of
+is :: is
+am :: ben
+are :: bent
+he is :: hij is
+she is :: zij is
+he eats :: hij eet
+she eats :: zij eet
+to eat :: eten
+eat :: eet
+eats :: eet
+to drink :: drinken
+drink :: drink
+drinks :: drinkt
+apple :: appel
+the apple :: de appel
+milk :: melk
+the milk :: de melk
+juice :: sap
+bread :: brood
+the bread :: het brood
+water :: water
+the water :: het water
+we eat :: wij eten
+we drink :: wij drinken
+you eat :: jij eet
+you drink :: jij drinkt

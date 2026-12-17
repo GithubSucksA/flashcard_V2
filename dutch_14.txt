@@ -1,0 +1,43 @@
+beach :: strand
+city :: stad
+building :: gebouw
+buildings :: gebouwen
+hotel :: hotel
+cities :: steden
+restaurant :: restaurant
+restaurants :: restaurants
+address :: adres
+route :: route
+street :: straat
+village :: dorp
+places :: plekken
+place :: plaats
+around :: om
+at home :: thuis
+centre :: centrum
+station :: station
+location :: locatie
+office :: kantoor
+estate :: landgoed
+bank :: bank
+bar :: bar
+harbour :: haven
+harbours :: havens
+library :: bibliotheek
+square :: plein
+ground :: grond
+corner :: hoek
+windmill :: windmolen
+farm :: boerderij
+everywhere :: overal
+somewhere :: ergens
+prison :: gevangenis
+airport :: vliegveld
+neighbourhood :: buurt
+inside :: binnen
+outside :: buiten
+where is the station :: waar is het station
+where is the supermarket :: waar is de supermarkt
+I live in the city :: ik woon in de stad
+the hotel is near the station :: het hotel is bij het station
+the library is in the centre :: de bibliotheek is in het centrum
